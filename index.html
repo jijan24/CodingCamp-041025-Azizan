@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+
+    <!-- Summary Cards -->
+    <div class="summary">
+      <div class="card">
+        <h3>Total Tasks</h3>
+        <p id="total">0</p>
+      </div>
+      <div class="card">
+        <h3>Completed</h3>
+        <p id="completed">0</p>
+      </div>
+      <div class="card">
+        <h3>Pending</h3>
+        <p id="pending">0</p>
+      </div>
+      <div class="card">
+        <h3>Progress</h3>
+        <p id="progress">0%</p>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Add a todo...">
+      <input type="date" id="date-input">
+      <button type="submit">+</button>
+    </form>
+
+    <!-- Filter -->
+    <input type="text" id="filter-input" placeholder="Search tasks...">
+    <button id="delete-all">Delete All</button>
+
+    <!-- Filter & Sort-->
+     <div class="filter-sort">
+        
+        
+
+        <select id="sort-select">
+            <option value="default">-- Sort By</option>
+            <option value="date-asc">Date ↑</option>
+            <option value="date-desc">Date ↓</option>
+            <option value="status-pending">Pending First</option>
+            <option value="status-done">Completed First</option>
+        </select>
+     </div>
+
+    <!-- Task Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr><td colspan="4" style="text-align:center;">No tasks found</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+
+
+  <footer>
+    Azizan RevoU 2025
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
